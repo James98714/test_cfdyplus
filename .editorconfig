@@ -1,0 +1,51 @@
+# EditorConfig 配置 - 確保所有編輯器使用一致的編碼和格式
+# 參考: https://editorconfig.org
+
+root = true
+
+# 所有文件
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Python 文件
+[*.py]
+indent_style = space
+indent_size = 4
+# 最大行長度 (PEP 8 建議)
+max_line_length = 100
+
+# TOML 文件
+[*.toml]
+indent_style = space
+indent_size = 2
+
+# INI/CFG 文件
+[*.{ini,cfg}]
+indent_style = space
+indent_size = 2
+
+# JSON 文件
+[*.json]
+indent_style = space
+indent_size = 2
+
+# YAML 文件
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# Markdown 文件
+[*.md]
+trim_trailing_whitespace = false
+indent_style = space
+indent_size = 2
+
+# 批處理/Shell 腳本
+[*.{bat,sh,ps1}]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2

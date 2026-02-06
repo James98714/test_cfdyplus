@@ -1,0 +1,36 @@
+# Git 屬性配置 - 確保 UTF-8 編碼的正確處理
+# 參考: https://git-scm.com/docs/gitattributes
+
+# 自動檢測行尾
+* text=auto
+
+# Python 文件 - 強制 LF 行尾，標記為文本
+*.py text eol=lf charset=utf-8
+
+# 配置文件
+*.toml text eol=lf charset=utf-8
+*.ini text eol=lf charset=utf-8
+*.cfg text eol=lf charset=utf-8
+*.txt text eol=lf charset=utf-8
+*.md text eol=lf charset=utf-8
+*.yml text eol=lf charset=utf-8
+*.yaml text eol=lf charset=utf-8
+*.json text eol=lf charset=utf-8
+*.sh text eol=lf charset=utf-8 diff=bash
+
+# Batch 檔案 - Windows 特定
+*.bat text eol=crlf charset=utf-8
+*.cmd text eol=crlf charset=utf-8
+
+# PowerShell 文件
+*.ps1 text eol=lf charset=utf-8
+
+# EditorConfig
+.editorconfig text eol=lf charset=utf-8
+
+# 二進制文件 - 不進行文本轉換
+*.pyc binary
+*.pyo binary
+*.pyd binary
+*.so binary
+*.ext binary
