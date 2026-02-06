@@ -1,0 +1,42 @@
+# Release Configuration
+# Version History and Release Management
+
+[metadata]
+project_name = "CFD y+ Calculator"
+repository = "https://github.com/James98714/test_cfdyplus.git"
+version_file = "pyproject.toml"
+
+[versioning]
+semantic_versioning = true
+current_version = "1.0.0"
+initial_version = "1.0.0"
+
+[version_scheme]
+# MAJOR.MINOR.PATCH
+major_changes = ["breaking:"]
+minor_changes = ["feat:"]
+patch_changes = ["fix:", "perf:"]
+
+[release_rules]
+# 自動發布規則
+auto_release = true
+require_tests_pass = true
+require_lint_pass = false
+create_release_notes = true
+push_to_remote = true
+remote_name = "origin"
+remote_branch = "main"
+
+[git]
+commit_template = "{type}: {message}"
+tag_format = "v{version}"
+tag_sign = false
+
+# Version History
+# Format: version | date | type | commits | previous
+
+## Release v1.0.0
+# Initial Release
+# Date: 2026-02-06
+# Type: INITIAL
+# Previous: N/A
